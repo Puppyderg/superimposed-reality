@@ -1,7 +1,7 @@
 {
- "version": "v.04",
- "file": "downloads/superimposed_reality-v.04-win.zip",
- "sha256": "bae970b39554e0b0d782c03e65a3f4ccb5479741555a3520647fab0d49b47d00",
- "size": 22121412,
- "notes": "Early: not fully tested, and not finished. Everyone needs v.04 to play together.\n- Leaving or closing the launcher also closes Noita.\n- Mods page: switch, reorder and save mod sets, compare with the other players and match theirs.\n- A warning when your mods differ, which you can turn off.\n- Character page with a choice between the default look and a skin.\n- Game mode cards that explain how each mode works.\n- Voice chat is off until you choose.\n- New sliders, switches, lists and prompts."
+ "version": "v.05",
+ "file": "downloads/superimposed_reality-v.05-win.zip",
+ "sha256": "f44dacc6da2e21fbd662e7d7fa3c6b2b3e7ea694010d0f6122e93eac2aa47316",
+ "size": 22277160,
+ "notes": "- New game and Continue go straight into the game, also for the player who joins. A new game always gets a new world.\n- Runs page: every run is kept with backups, and you can go back to an older run or backup.\n- Run history with time, gold, kills and deaths.\n- While you play, the host's side of the run is saved every 3 minutes, so a crash costs less.\n- Fixed: clicking next to a button could press it."
 }
