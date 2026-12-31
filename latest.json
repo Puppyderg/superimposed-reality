@@ -1,7 +1,7 @@
 {
- "version": "v.06",
- "file": "downloads/superimposed_reality-v.06-win.zip",
- "sha256": "32f1e6c757d52cc00dd41ca4f59d4f863f8ac15ff2133991e8be98a2dae1dc1b",
- "size": 22349327,
- "notes": "- Crash helper: says when Noita crashed, points to the mod that may be behind it, and starts again.\n- Challenges page: a daily world with a twist, three random rules, or a race to a depth or an amount of gold.\n- Skins walk, fly, kick and swim on the Character page before you pick one."
+ "version": "v.07",
+ "file": "downloads/superimposed_reality-v.07-win.zip",
+ "sha256": "43125515be1c112c6c7e26c4687ce711a007d4e883c04ec5627edf4bb5d392f2",
+ "size": 22377960,
+ "notes": "- Steam friends: see whose lobby you can join on the Play page, and invite friends from a list on the Party page.\n- Invites show up in the launcher. Accepting one in Steam also brings you in, as long as the launcher is open.\n- Can play together with v.06."
 }

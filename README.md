@@ -6,7 +6,7 @@ Co-op for [Noita](https://noitagame.com/) in one shared world. An unofficial bui
 > **This is an early version.** It is largely feature complete, but it is **not fully tested** and **not the finished product**: features are still missing, and some of what is here has only been checked outside the game. Expect bugs. The launcher changes files of some mods you have installed (it keeps the originals), so back up anything you'd hate to lose.
 
 <!-- download -->
-**[Download v.06 for Windows](downloads/superimposed_reality-v.06-win.zip?raw=true)** (22 MB)
+**[Download v.07 for Windows](downloads/superimposed_reality-v.07-win.zip?raw=true)** (22 MB)
 <!-- /download -->
 
 ![The Play page](images/play.png)
@@ -22,6 +22,7 @@ Co-op for [Noita](https://noitagame.com/) in one shared world. An unofficial bui
 - **Gold revive:** a game mode where you pay to bring a player back, with a marker that leads you to them.
 - **Extra rules,** such as double chest loot and double gold.
 - **Mod lists:** switch mods on and off, set their order, save sets, and compare or match them with the players who join.
+- **Steam friends:** see whose lobby you can join, invite friends from a list, and accept invites from Steam while the launcher is open.
 - **Run saves:** keep several runs side by side with automatic backups, and see how each one went.
 - **One click to play:** New game and Continue skip Noita's menu, for the host and for everyone who joins.
 - **Challenges:** a daily world with a twist, three random rules, or a race to a depth or an amount of gold.
