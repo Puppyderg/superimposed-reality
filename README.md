@@ -6,10 +6,12 @@ Co-op for [Noita](https://noitagame.com/) in one shared world. An unofficial bui
 > **This is an early version.** It is largely feature complete, but it is **not fully tested** and **not the finished product**: features are still missing, and some of what is here has only been checked outside the game. Expect bugs. The launcher changes files of some mods you have installed (it keeps the originals), so back up anything you'd hate to lose.
 
 <!-- download -->
-**[Download v.03 for Windows](downloads/superimposed_reality-v.03-win.zip?raw=true)** (22 MB)
+**[Download v.04 for Windows](downloads/superimposed_reality-v.04-win.zip?raw=true)** (22 MB)
 <!-- /download -->
 
 ![The Play page](images/play.png)
+
+![Game modes, each with an explanation](images/rules.png)
 
 ## What it does
 
@@ -19,6 +21,7 @@ Co-op for [Noita](https://noitagame.com/) in one shared world. An unofficial bui
 - **Smoother movement** for your partner and the enemies they run.
 - **Gold revive:** a game mode where you pay to bring a player back, with a marker that leads you to them.
 - **Extra rules,** such as double chest loot and double gold.
+- **Mod lists:** switch mods on and off, set their order, save sets, and compare or match them with the players who join.
 - **Player skins** from skin mods, sent to the other players.
 - **Fixes for other mods in co-op:** Goki's Things, Spells Evolutions, DKC Soundtrack and Wand DBG. You need the mods themselves from the Steam Workshop; none of their files are included here.
 

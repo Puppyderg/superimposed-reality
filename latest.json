@@ -1,7 +1,7 @@
 {
- "version": "v.03",
- "file": "downloads/superimposed_reality-v.03-win.zip",
- "sha256": "f8e01a9aea64e0965c91376308da96dcd327b07193ddb0ddb8cf5c56d039980b",
- "size": 21926048,
- "notes": "First public version. Early: not fully tested, and not finished.\n- Update button, and a way back to the version before.\n- Fixes for other mods are now small edits to your own copy.\n- Chests drop one set of items, with switches for double loot and double gold.\n- A marker leads you to a player's heart statue."
+ "version": "v.04",
+ "file": "downloads/superimposed_reality-v.04-win.zip",
+ "sha256": "bae970b39554e0b0d782c03e65a3f4ccb5479741555a3520647fab0d49b47d00",
+ "size": 22121412,
+ "notes": "Early: not fully tested, and not finished. Everyone needs v.04 to play together.\n- Leaving or closing the launcher also closes Noita.\n- Mods page: switch, reorder and save mod sets, compare with the other players and match theirs.\n- A warning when your mods differ, which you can turn off.\n- Character page with a choice between the default look and a skin.\n- Game mode cards that explain how each mode works.\n- Voice chat is off until you choose.\n- New sliders, switches, lists and prompts."
 }
