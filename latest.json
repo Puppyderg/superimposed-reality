@@ -1,7 +1,7 @@
 {
- "version": "v.05",
- "file": "downloads/superimposed_reality-v.05-win.zip",
- "sha256": "f44dacc6da2e21fbd662e7d7fa3c6b2b3e7ea694010d0f6122e93eac2aa47316",
- "size": 22277160,
- "notes": "- New game and Continue go straight into the game, also for the player who joins. A new game always gets a new world.\n- Runs page: every run is kept with backups, and you can go back to an older run or backup.\n- Run history with time, gold, kills and deaths.\n- While you play, the host's side of the run is saved every 3 minutes, so a crash costs less.\n- Fixed: clicking next to a button could press it."
+ "version": "v.06",
+ "file": "downloads/superimposed_reality-v.06-win.zip",
+ "sha256": "32f1e6c757d52cc00dd41ca4f59d4f863f8ac15ff2133991e8be98a2dae1dc1b",
+ "size": 22349327,
+ "notes": "- Crash helper: says when Noita crashed, points to the mod that may be behind it, and starts again.\n- Challenges page: a daily world with a twist, three random rules, or a race to a depth or an amount of gold.\n- Skins walk, fly, kick and swim on the Character page before you pick one."
 }

@@ -6,7 +6,7 @@ Co-op for [Noita](https://noitagame.com/) in one shared world. An unofficial bui
 > **This is an early version.** It is largely feature complete, but it is **not fully tested** and **not the finished product**: features are still missing, and some of what is here has only been checked outside the game. Expect bugs. The launcher changes files of some mods you have installed (it keeps the originals), so back up anything you'd hate to lose.
 
 <!-- download -->
-**[Download v.05 for Windows](downloads/superimposed_reality-v.05-win.zip?raw=true)** (22 MB)
+**[Download v.06 for Windows](downloads/superimposed_reality-v.06-win.zip?raw=true)** (22 MB)
 <!-- /download -->
 
 ![The Play page](images/play.png)
@@ -24,7 +24,9 @@ Co-op for [Noita](https://noitagame.com/) in one shared world. An unofficial bui
 - **Mod lists:** switch mods on and off, set their order, save sets, and compare or match them with the players who join.
 - **Run saves:** keep several runs side by side with automatic backups, and see how each one went.
 - **One click to play:** New game and Continue skip Noita's menu, for the host and for everyone who joins.
-- **Player skins** from skin mods, sent to the other players.
+- **Challenges:** a daily world with a twist, three random rules, or a race to a depth or an amount of gold.
+- **Crash helper:** says when Noita crashed, points to the mod that may be behind it, and gets you back in.
+- **Player skins** from skin mods, sent to the other players. Watch them move before you pick one.
 - **Fixes for other mods in co-op:** Goki's Things, Spells Evolutions, DKC Soundtrack and Wand DBG. You need the mods themselves from the Steam Workshop; none of their files are included here.
 
 ## Install
